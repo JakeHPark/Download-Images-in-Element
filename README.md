@@ -4,4 +4,6 @@ Downloads all the images—and optionally videos—in a selected element as a ZI
 
 ![Screenshot](https://raw.githubusercontent.com/JakeHPark/Download-Images-in-Element/refs/heads/main/Screenshot.png)
 
-There's a special-case implementation for Wikimedia. The icon is by [Pixel perfect](https://www.flaticon.com/authors/pixel-perfect).
+There's a special-case implementation for Wikimedia so that you can download the full-size images even if you can only see the thumbnails. If you want a more general implementation of this, download [Clean Media](https://github.com/JakeHPark/Clean-Media), which automatically expands gallery thumbnails to full-size images. This will allow Download Images in Element to target them instead.
+
+The icon is by [Pixel perfect](https://www.flaticon.com/authors/pixel-perfect).
